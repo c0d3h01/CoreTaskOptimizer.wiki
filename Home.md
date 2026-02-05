@@ -1,6 +1,5 @@
 # Core Task Optimizer
 
-- [Home](Home)
 - [Overview](Overview)
 
 ## Getting Started
