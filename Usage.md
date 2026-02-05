@@ -1,5 +1,3 @@
-# Usage
-
 ## Automatic Boot Run
 
 The module runs once per boot via `service.sh` after `sys.boot_completed` and a 30 second delay.
