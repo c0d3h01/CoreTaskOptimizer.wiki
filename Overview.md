@@ -1,5 +1,3 @@
-# Overview
-
 ## At A Glance
 
 Core Task Optimizer is a native C++ binary packaged as a Magisk style module. It runs once after boot, scans `/proc`, and applies scheduling, affinity, and IO priority policies to selected system tasks.
