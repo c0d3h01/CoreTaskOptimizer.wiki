@@ -1,1 +1,0 @@
-Core Task Optimizer documentation
