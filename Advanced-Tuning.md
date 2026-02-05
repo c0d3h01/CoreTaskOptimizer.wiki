@@ -1,4 +1,4 @@
-## This page covers safe ways to customize the module for your device.
+# This page covers safe ways to customize the module for your device.
 
 ## Adjust Task Patterns
 
