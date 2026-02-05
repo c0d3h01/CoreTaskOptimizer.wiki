@@ -26,4 +26,3 @@
 - [Build and Development](Build-and-Development)
 - [Module Layout](Module-Layout)
 - [Contributing](Contributing)
-- [Changelog](Changelog)
